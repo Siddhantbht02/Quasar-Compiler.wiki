@@ -1,3 +1,5 @@
+
+[wiki-home.md](https://github.com/user-attachments/files/22677582/wiki-home.md)
 # Welcome to the Quasar Compiler Wiki
 
 <div align="center">
@@ -8,15 +10,37 @@
 
 </div>
 
+# 📚 Wiki Navigation
+
+This wiki provides comprehensive documentation for the Quasar Compiler project. Use the links below to navigate to different sections:
+
+### Core Documentation
+
+| Page | Description |
+| :--- | :--- |
+| [[LanguageSpecification]] | Complete reference for the Quasar programming language |
+| [[CompilerArchitecture]] | Technical overview of the compiler's design and structure |
+| [[CompilationPhases]] | Detailed breakdown of each compilation phase |
+| [[BuildGuide]] | Step-by-step instructions to build and run the compiler |
+
+### Additional Resources
+
+| Page | Description |
+| :--- | :--- |
+| [[CodeExamples]] | Sample Quasar programs with explanations |
+| [[Troubleshooting]] | Common issues and their solutions |
+| [[ContributingGuide]] | How to contribute to the project |
 
 ## 🚀 Quick Start
 
 New to Quasar? Start here:
 
-1. Read the **[[Language-Specification]]** to understand Quasar syntax
-2. Check the **[[Build-Guide]]** to set up your environment
-3. Try the examples in **[[Code-Examples]]**
-4. Explore **[[Compiler-Architecture]]** for technical details
+1. Read the **[[LanguageSpecification]]** to understand Quasar syntax
+2. Check the **[[BuildGuide]]** to set up your environment
+3. Try the examples in **[[CodeExamples]]**
+4. Explore **[[Compiler
+[wiki-home.md](https://github.com/user-attachments/files/22677593/wiki-home.md)
+Architecture]]** for technical details
 
 ---
 
