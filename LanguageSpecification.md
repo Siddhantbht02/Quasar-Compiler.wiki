@@ -4,7 +4,7 @@
 
 **Complete reference for the Quasar programming language**
 
-[🏠 Home](Home) | [🏗️ Architecture](Compiler-Architecture) | [📝 Examples](Code-Examples)
+[🏠 Home](Home) | [🏗️ Architecture](CompilerArchitecture) | [📝 Examples](CodeExamples)
 
 </div>
 
