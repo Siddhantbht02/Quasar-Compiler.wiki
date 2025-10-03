@@ -4,7 +4,7 @@
 
 **Technical overview of the Quasar Compiler's design and implementation**
 
-[🏠 Home](Home) | [📖 Language](Language Specification) | [🔧 Phases](Compilation Phases)
+[🏠 Home](Home) | [📖 Language](LanguageSpecification) | [🔧 Phases](CompilationPhases)
 
 </div>
 
