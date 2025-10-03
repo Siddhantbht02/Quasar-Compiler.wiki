@@ -1,7 +1,7 @@
 # Build Guide
 
 Step-by-step instructions to build and run the Quasar Compiler project.
-🏠 [Home](Home) | 📖 [Language](Language-Specification) | 🏗️ [Architecture](Compiler-Architecture) | 📝 [Examples](Code-Examples)
+🏠 [Home](Home) | 📖 [Language](Language Specification) | 🏗️ [Architecture](Compiler Architecture) | 📝 [Examples](Code Examples)
 
 ---
 
