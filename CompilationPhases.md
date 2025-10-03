@@ -1,6 +1,6 @@
 # Quasar Compilation Phases
 
-🏠 [Home](Home) | 🏗️ [Architecture](Compiler Architecture) | 📖 [Language](Language Specification) | 📝 [Examples](Code Examples)
+🏠 [Home](Home) | 🏗️ [Architecture](CompilerArchitecture) | 📖 [Language](LanguageSpecification) | 📝 [Examples](CodeExamples)
 
 ---
 
