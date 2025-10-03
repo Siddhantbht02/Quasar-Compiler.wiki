@@ -8,31 +8,6 @@
 
 </div>
 
----
-
-## 📚 Wiki Navigation
-
-This wiki provides comprehensive documentation for the Quasar Compiler project. Use the links below to navigate to different sections:
-
-### Core Documentation
-
-| Page | Description |
-|------|-------------|
-| **[[Language-Specification]]** | Complete reference for the Quasar programming language |
-| **[[Compiler-Architecture]]** | Technical overview of the compiler's design and structure |
-| **[[Compilation-Phases]]** | Detailed breakdown of each compilation phase |
-| **[[Build-Guide]]** | Step-by-step instructions to build and run the compiler |
-
-### Additional Resources
-
-| Page | Description |
-|------|-------------|
-| **[[Code-Examples]]** | Sample Quasar programs with explanations |
-| **[[Troubleshooting]]** | Common issues and their solutions |
-| **[[API-Reference]]** | Internal APIs and data structures |
-| **[[Contributing-Guide]]** | How to contribute to the project |
-
----
 
 ## 🚀 Quick Start
 
