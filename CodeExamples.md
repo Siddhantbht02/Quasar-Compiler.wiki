@@ -1,7 +1,7 @@
 # Code Examples
 
 Sample Quasar programs with explanations and expected output.
-🏠 [Home](Home) | 📖 [Language](Language Specification) | 🏗️ [Architecture](Compiler Architecture) | 🔧 [Phases](Compilation Phases)
+🏠 [Home](Home) | 📖 [Language](LanguageSpecification) | 🏗️ [Architecture](CompilerArchitecture) | 🔧 [Phases](CompilationPhases)
 
 ---
 
